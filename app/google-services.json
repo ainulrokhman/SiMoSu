@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "511636044726",
+    "firebase_url": "https://db-simosu-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "db-simosu",
+    "storage_bucket": "db-simosu.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:511636044726:android:7d60eb7ace8d3e3a221f17",
+        "android_client_info": {
+          "package_name": "com.ainulrokhman.simosu"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA_k-BrgZurPX5uLRJUDlgxTuV6X_j1H5Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
